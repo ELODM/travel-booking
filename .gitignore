@@ -1,0 +1,29 @@
+# Configuration
+config/config.php
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.bak
+*.swp
+
+# Dependencies (if any)
+/vendor/
+/node_modules/
+
+# Environment
+.env
+.env.local
+.env.*.local
